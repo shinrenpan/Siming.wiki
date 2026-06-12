@@ -18,7 +18,9 @@ A high-performance FHIR R4 server written in Swift. Designed for Taiwan healthca
 
 ## What is Siming?
 
-Siming is a FHIR R4 server targeting Taiwan's healthcare ecosystem. Designed as a lighter, faster alternative to HAPI FHIR for small clinics that cannot afford large infrastructure.
+Siming is a **clinical data server** — it stores and searches clinical FHIR resources for small clinics. It is not a full terminology server: CodeSystem/ValueSet CRUD and operations (`$expand`, `$lookup`) are intentionally out of scope. Terminology validation is delegated to the optional HL7 Validator sidecar.
+
+Designed as a lighter, faster alternative to HAPI FHIR for small clinics that cannot afford large infrastructure.
 
 - **23 FHIR R4 resource types** — full CRUD, search, history, transactions
 - **TW Core IG v1.0.0 compliance** — 9/9 profiles validated
