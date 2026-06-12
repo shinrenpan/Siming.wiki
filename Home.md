@@ -14,6 +14,7 @@ A high-performance FHIR R4 server written in Swift. Designed for Taiwan healthca
 | 🇹🇼 [TW Core Conformance](TW-Core-Conformance) | TW Core IG compliance report and `$validate` |
 | 🖥️ [FHIR Browser](FHIR-Browser) | Built-in web UI at `GET /ui` |
 | 🔧 [API Examples](API-Examples) | curl examples for common operations |
+| 🔐 [SMART on FHIR](SMART-on-FHIR) | Resource server scope, interoperability testing setup |
 
 ## What is Siming?
 
