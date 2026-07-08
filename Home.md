@@ -2,7 +2,7 @@
 
 A high-performance FHIR R4 server written in Swift. Designed for Taiwan healthcare — TW Core IG compliant, NHI-ready architecture, one-command deployment.
 
-**Current version:** v1.0.0
+**Current version:** v1.0.2
 
 ## Quick Links
 
@@ -12,6 +12,7 @@ A high-performance FHIR R4 server written in Swift. Designed for Taiwan healthca
 | ⚙️ [Configuration](Configuration) | config.yml and environment variables |
 | 📦 [FHIR Resources & Search](FHIR-Resources-and-Search) | Supported resources and search parameters |
 | 🇹🇼 [TW Core Conformance](TW-Core-Conformance) | TW Core IG compliance report and `$validate` |
+| ⚙️ [The Generator](The-Generator) | How search is generated from FHIR packages — the architectural moat |
 | 🖥️ [FHIR Browser](FHIR-Browser) | Built-in web UI at `GET /ui` |
 | 🔧 [API Examples](API-Examples) | curl examples for common operations |
 | 🔐 [SMART on FHIR](SMART-on-FHIR) | Resource server scope, interoperability testing setup |
