@@ -2,7 +2,9 @@
 
 ## Supported Resources
 
-All 23 resources support full CRUD (read, create, update, delete), search, and history.
+All 24 resources support full CRUD (read, create, update, delete), search, and history.
+
+`PractitionerRole` is deliberately partial — see the note below the table.
 
 | Resource | Compartment |
 |---|---|
@@ -17,6 +19,7 @@ All 23 resources support full CRUD (read, create, update, delete), search, and h
 | DiagnosticReport | `GET /Patient/:id/DiagnosticReport` |
 | Immunization | `GET /Patient/:id/Immunization` |
 | Practitioner | — |
+| PractitionerRole | — |
 | Organization | — |
 | Location | — |
 | RelatedPerson | `GET /Patient/:id/RelatedPerson` |
@@ -29,6 +32,21 @@ All 23 resources support full CRUD (read, create, update, delete), search, and h
 | FamilyMemberHistory | `GET /Patient/:id/FamilyMemberHistory` |
 | Appointment | `GET /Patient/:id/Appointment` |
 | MedicationAdministration | `GET /Patient/:id/MedicationAdministration` |
+
+### PractitionerRole — partial coverage
+
+`PractitionerRole` was added for one downstream need: reading a practitioner's job title from `code[].coding[].display`.
+
+Only **`practitioner`** is indexed. It supports `:missing`, the `:Practitioner` type modifier, chaining (`practitioner.name=...`) and `_include=PractitionerRole:practitioner`:
+
+```
+GET /PractitionerRole?practitioner=<id>
+GET /PractitionerRole?practitioner=<id>&_include=PractitionerRole:practitioner
+```
+
+The other 12 R4 params — `active`, `date`, `email`, `endpoint`, `identifier`, `location`, `organization`, `phone`, `role`, `service`, `specialty`, `telecom` — are **not indexed**. Querying one returns unfiltered results, or `400` under `Prefer: handling=strict`.
+
+`GET /metadata` still advertises all 13 params: the CapabilityStatement is built from the loaded FHIR packages at startup and is independent of extractor coverage.
 
 ## Standard Search Parameters
 

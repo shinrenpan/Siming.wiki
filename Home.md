@@ -2,7 +2,7 @@
 
 A high-performance FHIR R4 server written in Swift. Designed for Taiwan healthcare — TW Core IG compliant, NHI-ready architecture, one-command deployment.
 
-**Current version:** v1.0.2
+**Current version:** v1.1.0
 
 ## Quick Links
 
@@ -23,7 +23,7 @@ Siming is a **clinical data server** — it stores and searches clinical FHIR re
 
 Designed as a lighter, faster alternative to HAPI FHIR for small clinics that cannot afford large infrastructure.
 
-- **23 FHIR R4 resource types** — full CRUD, search, history, transactions
+- **24 FHIR R4 resource types** — full CRUD, search, history, transactions
 - **TW Core IG v1.0.0 compliance** — 9/9 profiles validated
 - **Built-in FHIR browser** — `GET /ui` for CRUD without writing code
 - **One-command deployment** — `bash scripts/setup.sh`
