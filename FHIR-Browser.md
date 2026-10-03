@@ -6,7 +6,7 @@ Open **http://localhost:8080/ui** in any browser.
 
 ## Features
 
-- **Browse** all 24 resource types from the sidebar
+- **Browse** all 27 resource types from the sidebar
 - **Search** using FHIR query parameters
 - **Create** new resources with a JSON editor (POST)
 - **Edit** existing resources (PUT)

@@ -2,7 +2,7 @@
 
 ## Supported Resources
 
-All 24 resources support full CRUD (read, create, update, delete), search, and history.
+All 27 resources support full CRUD (read, create, update, delete), search, and history.
 
 `PractitionerRole` is deliberately partial — see the note below the table.
 
@@ -32,6 +32,9 @@ All 24 resources support full CRUD (read, create, update, delete), search, and h
 | FamilyMemberHistory | `GET /Patient/:id/FamilyMemberHistory` |
 | Appointment | `GET /Patient/:id/Appointment` |
 | MedicationAdministration | `GET /Patient/:id/MedicationAdministration` |
+| Task | — (search `Task?patient=Patient/:id`) |
+| Device | `GET /Patient/:id/Device` |
+| QuestionnaireResponse | `GET /Patient/:id/QuestionnaireResponse` |
 
 ### PractitionerRole — partial coverage
 
